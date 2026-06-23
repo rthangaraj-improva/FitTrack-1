@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FitTrack.Api/FitTrack.Api.csproj" />
+  <Project Path="FitTrack.Core/FitTrack.Core.csproj" />
+  <Project Path="FitTrack.Data/FitTrack.Data.csproj" />
+  <Project Path="FitTrack.Messaging/FitTrack.Messaging.csproj" />
+  <Project Path="FitTrack.Tests/FitTrack.Tests.csproj" />
+</Solution>

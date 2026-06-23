@@ -1,0 +1,9 @@
+# Ignore build results
+[Bb]in/
+[Oo]bj/
+
+# Ignore Test Results
+TestResults/
+
+# Ignore Visual Studio local settings
+.vs/
